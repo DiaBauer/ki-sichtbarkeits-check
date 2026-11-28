@@ -43,7 +43,7 @@ function marke(id: Herkunft, name: string, kontaktUrl: string, ctaHeadline: stri
 }
 
 export const BRANDS: Record<Herkunft, Brand> = {
-  agenticweb: marke("agenticweb", "agenticweb.studio", "https://agenticweb.studio/#kontakt", "Wie geht es nach dem Bericht weiter?"),
+  agenticweb: marke("agenticweb", "agenticweb.studio", "https://ki.services/#kontakt", "Wie geht es nach dem Bericht weiter?"),
   kiservices: marke("kiservices", "KI.services", "https://ki.services/#kontakt", "Wie geht es nach dem Bericht weiter?"),
   marketingstudio: marke("marketingstudio", "marketing-studio.ai", "https://marketing-studio.ai/#kontakt", "Wie geht es nach dem Bericht weiter?"),
 };
